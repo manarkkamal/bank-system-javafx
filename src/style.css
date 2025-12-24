@@ -1,0 +1,91 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial";
+    -fx-background-color: #f4f6f8;
+}
+
+.label {
+    -fx-font-size: 14px;
+}
+
+.label:title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: #1976d2;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 8 16;
+    -fx-background-radius: 6;
+}
+
+.button:hover {
+    -fx-background-color: #1565c0;
+}
+
+.text-field, .password-field {
+    -fx-font-size: 13px;
+    -fx-padding: 6;
+}
+
+.table-view {
+    -fx-background-radius: 6;
+}
+.button.deposit {
+    -fx-background-color: #2e7d32;
+}
+
+.button.deposit:hover {
+    -fx-background-color: #1b5e20;
+}
+
+.button.withdraw {
+    -fx-background-color: #c62828;
+}
+
+.button.withdraw:hover {
+    -fx-background-color: #8e0000;
+}
+.root.dark {
+    -fx-background-color: #121212;
+}
+
+.root.dark .label {
+    -fx-text-fill: #e0e0e0;
+}
+
+.root.dark .table-view {
+    -fx-background-color: #1e1e1e;
+}
+
+.root.dark .button {
+    -fx-background-color: #333;
+}
+.account-card {
+    -fx-background-color: white;
+    -fx-padding: 15;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #dddddd;
+}
+
+.root.dark .account-card {
+    -fx-background-color: #1e1e1e;
+    -fx-border-color: #333;
+}
+
+.account-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.account-balance {
+    -fx-font-size: 16px;
+    -fx-text-fill: #2e7d32;
+    -fx-font-weight: bold;
+}
+
+.root.dark .account-balance {
+    -fx-text-fill: #81c784;
+}
